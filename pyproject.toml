@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "sihyun-architecture"
+version = "0.1.0"
+description = "치유농장·건축 인허가 체크리스트 자동화 툴킷 (GPT/Codex 기반)"
+readme = "README.md"
+license = {text = "MIT"}
+keywords = ["healing-farm", "architecture", "automation", "checklist", "openai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+sihyun-checklist = "sihyun_arch.checklist:run"
+
+[project.urls]
+Homepage = "https://github.com/pamsyra7/sihyun-architecture"
